@@ -1,4 +1,4 @@
-第一步，下载源代码，进行安装`pip install -e .`
+第一步，下载源代码，进入源码目录，进行安装`pip install -e .`
 
 第二步，按照下图新建一个Debug，
 ![](https://raw.githubusercontent.com/wiki/ricequant/rqalpha/QQ20160807-1@2x.png)
