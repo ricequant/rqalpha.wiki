@@ -5,3 +5,7 @@
 
 第三步，点击debug即可进行单步调试了。
 ![](https://raw.githubusercontent.com/wiki/ricequant/rqalpha/QQ20160807-0@2x.png)
+
+----
+
+Windows用户调试 https://github.com/ricequant/rqalpha/issues/7
